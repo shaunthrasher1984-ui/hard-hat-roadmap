@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-11-28T18:14:26Z",
+"generated_at":"2026-11-29T18:42:15Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
-"OHS":11,
-"CM":31
+"OHS":8,
+"CM":32
 },
 "sources":[
 {
@@ -30,13 +30,13 @@
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":295,
-"kept":31
+"kept":29
 },
 {
 "id":"opg",
 "name":"Ontario Power Generation careers (RSS feed)",
 "status":"ok",
-"fetched":151,
+"fetched":142,
 "kept":0
 },
 {
@@ -72,18 +72,66 @@
 ],
 "attribution":{},
 "filter_stats":{
-"in":507,
-"not_canada":75,
-"no_track":298,
+"in":498,
+"not_canada":93,
+"no_track":282,
 "blocked":0,
 "too_old":26,
 "bad_date":0,
 "bad_url":0,
-"duplicate":66,
+"duplicate":57,
 "over_cap":0,
-"kept":42
+"kept":40
 },
 "jobs":[
+{
+"title":"Structural Superintendent - Future Opportunities",
+"employer":"Aecon",
+"city":"Calgary",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-11-29",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Calgary-Structural-Superintendent-Future-Opportunities-AB/603261117/",
+"id":"94e1d10d4b"
+},
+{
+"title":"Piping Superintendent - Future Opportunities",
+"employer":"Aecon",
+"city":"Calgary",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-11-29",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Calgary-Piping-Superintendent-Future-Opportunities-AB/603260617/",
+"id":"dfd830f2df"
+},
+{
+"title":"Millwright Superintendent - Future Opportunities",
+"employer":"Aecon",
+"city":"Calgary",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-11-29",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Calgary-Millwright-Superintendent-Future-Opportunities-AB/603261517/",
+"id":"31df0f6829"
+},
+{
+"title":"Instrumentation Superintendent - Future Opportunities",
+"employer":"Aecon",
+"city":"Calgary",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-11-29",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Calgary-Instrumentation-Superintendent-Future-Opportunities-AB/603261417/",
+"id":"61bc1196ae"
+},
 {
 "title":"Superintendent",
 "employer":"Aecon",
@@ -325,30 +373,6 @@
 "id":"a41668da43"
 },
 {
-"title":"Coordinator, Project Controls",
-"employer":"Aecon",
-"city":"Calgary",
-"prov":"AB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-11-26",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Calgary-Coordinator%2C-Project-Controls-AB/608420017/",
-"id":"0a041ee90f"
-},
-{
-"title":"Construction Coordinator Co-op",
-"employer":"Aecon",
-"city":"Scarborough",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-26",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/stconnect/job/Scarborough-Construction-Coordinator-Co-op-ON/608409317/",
-"id":"c0a0a5b959"
-},
-{
 "title":"Track Superintendent (Future Opportunities)",
 "employer":"Aecon",
 "city":"Toronto",
@@ -397,18 +421,6 @@
 "id":"1491012a2f"
 },
 {
-"title":"Substations Superintendent",
-"employer":"Aecon",
-"city":"Cambridge",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-24",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Cambridge-Substations-Superintendent-ON/603994817/",
-"id":"316e04a83a"
-},
-{
 "title":"Construction Manager (NOC Code 70010)",
 "employer":"Chandos",
 "city":"Ottawa",
@@ -455,42 +467,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Pickering-Sr_-EHS-Advisor-ON/604647617/",
 "id":"e0fb513310"
-},
-{
-"title":"EHS Coordinator - AOTHR",
-"employer":"Aecon",
-"city":"Kawartha Lakes",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-11-16",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Kawartha-Lakes-EHS-Coordinator-AOTHR-ON/605453417/",
-"id":"2e8ff862d6"
-},
-{
-"title":"Coordinator, EHS",
-"employer":"Aecon",
-"city":"Scarborough",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-11-16",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Scarborough-Coordinator%2C-EHS-ON/608082217/",
-"id":"d803fe96f9"
-},
-{
-"title":"Advisor, EHS",
-"employer":"Aecon",
-"city":"Vancouver",
-"prov":"BC",
-"region":"CA",
-"track":"OHS",
-"posted":"2026-11-13",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Vancouver-Advisor%2C-EHS-Brit/607057517/",
-"id":"2d4f2c31ec"
 },
 {
 "title":"Superintendent",
