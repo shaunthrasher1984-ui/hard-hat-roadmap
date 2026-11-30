@@ -28,7 +28,7 @@ Run locally: `python scripts/fetch_jobs.py --out jobs-live.json` (Python 3.9+, s
 
 `.github/workflows/weekly-refresh.yml` runs every Monday at 10:00 UTC (about 6:00 AM Atlantic Standard Time / 7:00 AM Atlantic Daylight Time in America/Moncton) and on demand from the Actions tab. It has no hour-of-day skip gate, so a late GitHub cron still runs.
 
-It refreshes `jobs-live.json`, re-checks every link in `internships.json` (marks `closed` or `not_found` when the posting is gone; leaves the previous status when the check is inconclusive), writes `weekly-update.json` (last updated date plus week-over-week new/closed counts, compared with the previous weekly-update job ids so a mid-week daily refresh does not zero out the note), copies both JSON files into `index.html`, commits those data files, and deploys Pages. A commit is expected every week so GitHub does not auto-disable the scheduled workflow after 60 days of inactivity.
+It refreshes `jobs-live.json`, re-checks every link in `internships.json` (marks `closed` or `not_found` when the posting is gone; leaves the previous status when the check is inconclusive), writes `weekly-update.json` (last updated date plus week-over-week new/closed counts, compared with the previous weekly-update job ids so a mid-week daily refresh does not zero out the note), copies both JSON files into `index.html`, refreshes `last-updated.json` from git history (without stamping unchanged pages), commits those data files, and deploys Pages. A commit is expected every week so GitHub does not auto-disable the scheduled workflow after 60 days of inactivity.
 
 The daily `jobs-live.yml` workflow still exists. It no longer requires the runner clock to be 6 AM Toronto; it skips only if `jobs-live.json` was already generated today.
 
@@ -96,4 +96,23 @@ Run locally:
 
 ```
 python3 scripts/check_guide_links.py
+```
+
+## Per-page last-updated dates
+
+`write_last_updated.py` writes `last-updated.json` and syncs it into `index.html` (and the legal page footers). Each SPA route and each standalone legal page gets a calendar date in America/Toronto from the latest git commit that changed that page's source file:
+
+- Guides → `guides.json`
+- Daily Finds → `posts.json`
+- Live postings → `jobs-live.json`
+- Internships → `internships.json`
+- Legal pages → the matching file under `legal/`
+- Other views (Home, Roadmaps, Training, Tools, and so on) → `index.html`, ignoring the weekly-update note, the inlined internships block, and the last-updated embed itself
+
+The Monday `weekly-refresh.yml` workflow and the daily `jobs-live.yml` workflow both run this script before they commit. A jobs refresh therefore updates the Live Postings date only; unchanged pages keep the date they already had.
+
+Run locally:
+
+```
+python3 scripts/write_last_updated.py
 ```

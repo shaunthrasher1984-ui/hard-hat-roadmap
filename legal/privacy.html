@@ -34,6 +34,8 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
 footer nav{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0}
 .back{display:inline-block;margin-bottom:8px;font-size:.9rem}
 .todo-email{display:inline-block;background:#1a2a3d;border:1px dashed #f5b400;color:#f5b400;padding:2px 8px;border-radius:6px;font-weight:700;font-size:.9em}
+footer .footer-updated{margin:8px 0 0}
+footer .footer-updated time{font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -146,8 +148,29 @@ footer nav{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0}
       <a href="copyright.html">Copyright</a>
     </nav>
     <p>© 2026 Shaun Thrasher. Hard Hat Roadmap™. All rights reserved.</p>
+    <p class="footer-updated"><span data-i18n="footer_updated">Last updated</span> <time id="footerUpdated" datetime="2026-10-05">5 October 2026</time></p>
+
     <p>Hard Hat Roadmap is an independent practice and career resource. Not affiliated with IHSA, BCRSP, CCOHS, PMI, CCA, or any certification body.</p>
   </footer>
 </div>
+
+<script>
+(function(){
+  var LABELS={en:'Last updated',fr:'Dernière mise à jour',es:'Última actualización'};
+  var t=document.getElementById('footerUpdated');
+  if(!t)return;
+  var lang='en';
+  try{var v=localStorage.getItem('hhr_lang');if(v&&LABELS[v])lang=v}catch(e){}
+  var label=document.querySelector('.footer-updated [data-i18n="footer_updated"]');
+  if(label)label.textContent=LABELS[lang];
+  var iso=t.getAttribute('datetime');
+  if(iso){
+    var p=iso.split('-');
+    var d=new Date(Date.UTC(+p[0],(+p[1]||1)-1,+p[2]||1));
+    var loc=lang==='fr'?'fr-CA':lang==='es'?'es-ES':'en-CA';
+    try{t.textContent=d.toLocaleDateString(loc,{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'})}catch(e){}
+  }
+})();
+</script>
 </body>
 </html>
