@@ -54,12 +54,14 @@ jobs:
             --prev-jobs /tmp/prev-jobs-live.json --jobs jobs-live.json \
             --prev-internships /tmp/prev-internships.json --internships internships.json \
             --out weekly-update.json --index index.html
+      - name: Refresh per-page last-updated dates from git history
+        run: python scripts/write_last_updated.py
       - name: Commit data files
         id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add jobs-live.json internships.json weekly-update.json index.html guides-link-check.json guides.json
+          git add jobs-live.json internships.json weekly-update.json index.html guides-link-check.json guides.json last-updated.json legal/*.html
           if git diff --cached --quiet; then
             echo "No data changes, which is unexpected; touching weekly-update stamp is required."
             exit 1
