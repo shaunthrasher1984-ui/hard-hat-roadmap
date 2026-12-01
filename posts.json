@@ -264,6 +264,18 @@
       "url": "https://www.hkcconstruction.com/jobs/junior-construction-project-coordinator",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-01-supervisor-awareness-5-steps",
+      "date": "2026-12-01",
+      "track": "OHS",
+      "type": "free_training",
+      "title": "Supervisor Health and Safety Awareness in 5 Steps",
+      "org": "Ontario Ministry of Labour, Immigration, Training and Skills Development",
+      "summary": "Free Ontario government training that meets the basic supervisor health and safety awareness requirement under O. Reg. 297/13, available as eLearning or a workbook.",
+      "url": "https://www.ontario.ca/page/supervisor-health-and-safety-awareness-five-steps",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
