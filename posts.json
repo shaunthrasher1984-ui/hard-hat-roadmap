@@ -300,6 +300,18 @@
       "url": "https://jobs.pomerleau.ca/en_US/Jobs/JobDetail/7301/4028",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-03-autodesk-education-access",
+      "date": "2026-12-03",
+      "track": "CM",
+      "type": "free_training",
+      "title": "Autodesk free education access (AutoCAD, Revit)",
+      "org": "Autodesk",
+      "summary": "Students and educators can get free educational access to AutoCAD, Revit and other Autodesk design tools to build drawing and BIM skills for a portfolio.",
+      "url": "https://www.autodesk.com/education/edu-software/overview",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
