@@ -313,6 +313,18 @@
       "end_date": "",
       "status": "open",
       "resource_id": "r122"
+    },
+    {
+      "id": "p-2026-12-03-wsps-psychological-safety-hazards",
+      "date": "2026-12-03",
+      "track": "OHS",
+      "type": "free_training",
+      "title": "Free WSPS webinar: Identifying Psychological Safety Hazards in the Workplace",
+      "org": "Workplace Safety & Prevention Services (WSPS)",
+      "summary": "A free 90 minute live webinar on spotting psychosocial hazards at work using inspections, investigations, surveys and workplace data, with sessions on Dec 8, 2026 and Jan 13, 2027.",
+      "url": "https://shop.wsps.ca/collections/safety-connection-identifying-psychological-safety-hazards-in-the-workplace",
+      "end_date": "2027-01-13",
+      "status": "open"
     }
   ]
 }
