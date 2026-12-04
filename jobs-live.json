@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-12-03T12:35:31Z",
+"generated_at":"2026-12-04T19:03:33Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
-"OHS":9,
-"CM":36
+"OHS":11,
+"CM":37
 },
 "sources":[
 {
@@ -22,7 +22,7 @@
 "id":"chandos",
 "name":"Chandos careers (SmartRecruiters Posting API)",
 "status":"ok",
-"fetched":60,
+"fetched":59,
 "kept":12
 },
 {
@@ -30,13 +30,13 @@
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":295,
-"kept":33
+"kept":36
 },
 {
 "id":"opg",
 "name":"Ontario Power Generation careers (RSS feed)",
 "status":"ok",
-"fetched":135,
+"fetched":146,
 "kept":0
 },
 {
@@ -72,18 +72,78 @@
 ],
 "attribution":{},
 "filter_stats":{
-"in":490,
-"not_canada":83,
-"no_track":264,
+"in":500,
+"not_canada":79,
+"no_track":300,
 "blocked":0,
-"too_old":25,
+"too_old":24,
 "bad_date":0,
 "bad_url":0,
-"duplicate":73,
+"duplicate":49,
 "over_cap":0,
-"kept":45
+"kept":48
 },
 "jobs":[
+{
+"title":"Project Director- Bruce Power- SGR",
+"employer":"Aecon",
+"city":"Kincardine",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-04",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Kincardine-Project-Director-Bruce-Power-SGR-ON/606844317/",
+"id":"b8b7cea1df"
+},
+{
+"title":"Estimator",
+"employer":"Aecon",
+"city":"Vancouver",
+"prov":"BC",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-04",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Vancouver-Estimator-Brit/607796517/",
+"id":"ef4c46cc57"
+},
+{
+"title":"Deputy Construction Director",
+"employer":"Aecon",
+"city":"Hamilton",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-04",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Hamilton-Deputy-Construction-Director-ON/607784117/",
+"id":"182a30b16b"
+},
+{
+"title":"Conseiller santé, sécurité - Health and Safety Advisor",
+"employer":"Aecon",
+"city":"Montreal",
+"prov":"QC",
+"region":"QC",
+"track":"OHS",
+"posted":"2026-12-04",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Montreal-Conseiller-sant%C3%A9%2C-s%C3%A9curit%C3%A9-Health-and-Safety-Advisor-Qu%C3%A9b/598879417/",
+"id":"a47353cfb1"
+},
+{
+"title":"Senior Estimator",
+"employer":"Chandos",
+"city":"Edmonton",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-03",
+"source":"Chandos careers (SmartRecruiters Posting API)",
+"url":"https://jobs.smartrecruiters.com/Chandos/744000165122029",
+"id":"5cb2473bdb"
+},
 {
 "title":"Project Coordinator",
 "employer":"Aecon",
@@ -95,6 +155,18 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/ONxpress/job/Toronto-Project-Coordinator-ON/606790317/",
 "id":"56ef878bca"
+},
+{
+"title":"Manager, Project",
+"employer":"Aecon",
+"city":"Calgary",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-03",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Calgary-Manager%2C-Project-AB/608644617/",
+"id":"85c26c8ae8"
 },
 {
 "title":"Jr. Estimator",
@@ -119,6 +191,18 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Calgary-EHS-Director-AB/606796017/",
 "id":"9a7f48cc7b"
+},
+{
+"title":"EHS Advisor",
+"employer":"Aecon",
+"city":"Brantford",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-03",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Brantford-EHS-Advisor-ON/608659717/",
+"id":"ff4540086d"
 },
 {
 "title":"Director, Project Controls",
@@ -301,18 +385,6 @@
 "id":"03d9ee4e47"
 },
 {
-"title":"Sr. Estimator, Substations",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-30",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Sr_-Estimator%2C-Substations-ON/608502717/",
-"id":"979e5b32c1"
-},
-{
 "title":"Project Manager",
 "employer":"Aecon",
 "city":"Port Hope",
@@ -335,18 +407,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Caledon-Project-Coordinator%2C-Aggregates-ON/604977617/",
 "id":"bef962627c"
-},
-{
-"title":"Project Controls Director",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-30",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Project-Controls-Director-ON/603301317/",
-"id":"42c66a70c1"
 },
 {
 "title":"Health & Safety Advisor",
@@ -383,18 +443,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Toronto-EHS-Director-ON/603302317/",
 "id":"1e61b6ad07"
-},
-{
-"title":"Deputy Project Director",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-30",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Deputy-Project-Director-ON/603302217/",
-"id":"30399f4ee5"
 },
 {
 "title":"Structural Superintendent - Future Opportunities",
@@ -587,18 +635,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000160273330",
 "id":"95476724fe"
-},
-{
-"title":"Senior Estimator",
-"employer":"Chandos",
-"city":"Edmonton",
-"prov":"AB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-11-05",
-"source":"Chandos careers (SmartRecruiters Posting API)",
-"url":"https://jobs.smartrecruiters.com/Chandos/744000159931836",
-"id":"392fea30a4"
 },
 {
 "title":"Project Manager (Municipal Infrastructure)",
