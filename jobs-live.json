@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-12-05T18:47:02Z",
+"generated_at":"2026-12-06T18:43:49Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
 "OHS":11,
-"CM":31
+"CM":28
 },
 "sources":[
 {
@@ -23,14 +23,14 @@
 "name":"Chandos careers (SmartRecruiters Posting API)",
 "status":"ok",
 "fetched":61,
-"kept":12
+"kept":10
 },
 {
 "id":"aecon",
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":295,
-"kept":30
+"kept":29
 },
 {
 "id":"opg",
@@ -73,17 +73,89 @@
 "attribution":{},
 "filter_stats":{
 "in":507,
-"not_canada":109,
-"no_track":270,
+"not_canada":141,
+"no_track":244,
 "blocked":0,
-"too_old":24,
+"too_old":26,
 "bad_date":0,
 "bad_url":0,
-"duplicate":62,
+"duplicate":57,
 "over_cap":0,
-"kept":42
+"kept":39
 },
 "jobs":[
+{
+"title":"Superintendent - YNSE",
+"employer":"Aecon",
+"city":"North York",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-06",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/North-York-Superintendent-YNSE-ON/605171317/",
+"id":"0f38dd2736"
+},
+{
+"title":"Superintendent - Future Opportunities",
+"employer":"Aecon",
+"city":"North York",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-06",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/North-York-Superintendent-Future-Opportunities-ON/604300817/",
+"id":"fa262e400c"
+},
+{
+"title":"Superintendent",
+"employer":"Aecon",
+"city":"Hamilton",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-06",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Hamilton-Superintendent-ON/605983117/",
+"id":"2125490bd8"
+},
+{
+"title":"Senior Superintendent",
+"employer":"Aecon",
+"city":"Scarborough",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-06",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Scarborough-Senior-Superintendent-ON/606910417/",
+"id":"89fee608b8"
+},
+{
+"title":"Deputy Project Director",
+"employer":"Aecon",
+"city":"Bowmanville",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-06",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Bowmanville-Deputy-Project-Director-ON/604295617/",
+"id":"fce9cf9d59"
+},
+{
+"title":"Construction Manager (YNSE)",
+"employer":"Aecon",
+"city":"North York",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-06",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/North-York-Construction-Manager-%28YNSE%29-ON/605171117/",
+"id":"92f2c94819"
+},
 {
 "title":"Superintendent, Civil Structural",
 "employer":"Aecon",
@@ -95,42 +167,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Toronto-Superintendent%2C-Civil-Structural-ON/604286217/",
 "id":"5102d2003a"
-},
-{
-"title":"Sr. Estimator, Transmission",
-"employer":"Aecon",
-"city":"Calgary",
-"prov":"AB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-05",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Calgary-Sr_-Estimator%2C-Transmission-AB/604210817/",
-"id":"df8926b1f7"
-},
-{
-"title":"Project Engineer",
-"employer":"Aecon",
-"city":"Chalk River",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-05",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Chalk-River-Project-Engineer-ON/605109317/",
-"id":"a7238d40da"
-},
-{
-"title":"Project Coordinator",
-"employer":"Aecon",
-"city":"Niverville",
-"prov":"MB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-05",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Niverville-Project-Coordinator-MB/607838817/",
-"id":"b3d1dfdd77"
 },
 {
 "title":"Project Coordinator",
@@ -145,16 +181,16 @@
 "id":"d1f066f2e2"
 },
 {
-"title":"Manager, Project (Telecommunications)",
+"title":"Project Coordinator",
 "employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
+"city":"Niverville",
+"prov":"MB",
+"region":"CA",
 "track":"CM",
 "posted":"2026-12-05",
 "source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Manager%2C-Project-%28Telecommunications%29-ON/599046717/",
-"id":"487e2bec71"
+"url":"https://jobs.aecon.com/job/Niverville-Project-Coordinator-MB/607838817/",
+"id":"b3d1dfdd77"
 },
 {
 "title":"Manager, EHS",
@@ -167,18 +203,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Toronto-Manager%2C-EHS-ON/607832117/",
 "id":"b46ac1bfb4"
-},
-{
-"title":"Estimator",
-"employer":"Aecon",
-"city":"Vancouver",
-"prov":"BC",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-04",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Vancouver-Estimator-Brit/607796517/",
-"id":"ef4c46cc57"
 },
 {
 "title":"Senior Estimator",
@@ -313,42 +337,6 @@
 "id":"8d5acc0458"
 },
 {
-"title":"SEM Superintendent - Concrete Works",
-"employer":"Aecon",
-"city":"Scarborough",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-01",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/stconnect/job/Scarborough-SEM-Superintendent-Concrete-Works-ON/607639217/",
-"id":"c31127db49"
-},
-{
-"title":"Project Manager - Heavy Industrial",
-"employer":"Aecon",
-"city":"Cambridge",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-01",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Cambridge-Project-Manager-Heavy-Industrial-ON/605032817/",
-"id":"23f5347759"
-},
-{
-"title":"Project Engineer",
-"employer":"Aecon",
-"city":"Surrey",
-"prov":"BC",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-01",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Surrey-Project-Engineer-Brit/607611317/",
-"id":"59a4eb33ff"
-},
-{
 "title":"Director, EHS",
 "employer":"Aecon",
 "city":"Hamilton",
@@ -409,7 +397,7 @@
 "id":"1e61b6ad07"
 },
 {
-"title":"Structural Superintendent - Future Opportunities",
+"title":"Instrumentation Superintendent - Future Opportunities",
 "employer":"Aecon",
 "city":"Calgary",
 "prov":"AB",
@@ -417,8 +405,8 @@
 "track":"CM",
 "posted":"2026-11-29",
 "source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Calgary-Structural-Superintendent-Future-Opportunities-AB/603261117/",
-"id":"94e1d10d4b"
+"url":"https://jobs.aecon.com/job/Calgary-Instrumentation-Superintendent-Future-Opportunities-AB/603261417/",
+"id":"61bc1196ae"
 },
 {
 "title":"Assistant Superintendent (Telecommunications)",
@@ -507,18 +495,6 @@
 {
 "title":"Superintendent",
 "employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-17",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
-"id":"717e57681d"
-},
-{
-"title":"Superintendent",
-"employer":"Aecon",
 "city":"Calgary",
 "prov":"AB",
 "region":"CA",
@@ -527,6 +503,18 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Calgary-Superintendent-AB/604664817/",
 "id":"730c1bb0bc"
+},
+{
+"title":"Superintendent",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-11-17",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
+"id":"717e57681d"
 },
 {
 "title":"Superintendent",
@@ -563,30 +551,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000160273330",
 "id":"95476724fe"
-},
-{
-"title":"Project Manager (Municipal Infrastructure)",
-"employer":"Chandos",
-"city":"Burnaby",
-"prov":"BC",
-"region":"CA",
-"track":"CM",
-"posted":"2026-11-05",
-"source":"Chandos careers (SmartRecruiters Posting API)",
-"url":"https://jobs.smartrecruiters.com/Chandos/744000159978400",
-"id":"9e28f94ea9"
-},
-{
-"title":"Project Coordinator",
-"employer":"Chandos",
-"city":"Calgary",
-"prov":"AB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-11-05",
-"source":"Chandos careers (SmartRecruiters Posting API)",
-"url":"https://jobs.smartrecruiters.com/Chandos/744000159871770",
-"id":"885aa45c32"
 }
 ]
 }
