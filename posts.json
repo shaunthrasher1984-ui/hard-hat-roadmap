@@ -361,6 +361,18 @@
       "url": "https://habitatgta.ca/volunteer/",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-08-ihsa-construction-safety-app",
+      "date": "2026-12-08",
+      "track": "OHS",
+      "type": "free_training",
+      "title": "IHSA Construction Safety App (free)",
+      "org": "Infrastructure Health & Safety Association (IHSA)",
+      "summary": "A free web app that explains Ontario construction health and safety law (OHSA and O. Reg. 213/91) in plain language across 50+ topics, in English and French.",
+      "url": "https://ohsguide.ihsa.ca/en",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
