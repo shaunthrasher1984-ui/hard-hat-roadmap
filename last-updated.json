@@ -1,114 +1,114 @@
 {
   "schema": 1,
   "timezone": "America/Toronto",
-  "generated_at": "2026-12-07T18:41:36-05:00",
+  "generated_at": "2026-12-08T16:57:03-05:00",
   "pages": {
     "home": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "roadmaps": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "training": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "skills": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "tools": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "tools/resume": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "tools/gap": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "tools/interview": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "guides": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "guides.json"
     },
     "guides/certs": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "guides.json"
     },
     "guides/rights": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "guides.json"
     },
     "guides/pay": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "guides.json"
     },
     "guides/kit": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "guides.json"
     },
     "guides/newcomers": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "guides.json"
     },
     "guides/toolbox": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "guides.json"
     },
     "guides/designations": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "guides.json"
     },
     "careers": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "finds": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "posts.json"
     },
     "live": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "jobs-live.json"
     },
     "internships": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "internships.json"
     },
     "jobs": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "library": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "ppe": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "about": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "index.html"
     },
     "legal/terms": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "legal/terms.html"
     },
     "legal/privacy": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "legal/privacy.html"
     },
     "legal/copyright": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "legal/copyright.html"
     }
   }
