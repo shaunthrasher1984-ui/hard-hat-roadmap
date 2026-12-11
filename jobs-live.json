@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-12-10T00:54:09Z",
+"generated_at":"2026-12-11T03:25:09Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
-"OHS":11,
-"CM":33
+"OHS":10,
+"CM":37
 },
 "sources":[
 {
@@ -30,13 +30,13 @@
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":295,
-"kept":33
+"kept":36
 },
 {
 "id":"opg",
 "name":"Ontario Power Generation careers (RSS feed)",
 "status":"ok",
-"fetched":155,
+"fetched":149,
 "kept":2
 },
 {
@@ -76,18 +76,150 @@
 }
 },
 "filter_stats":{
-"in":510,
-"not_canada":152,
-"no_track":227,
+"in":504,
+"not_canada":81,
+"no_track":295,
 "blocked":0,
 "too_old":25,
 "bad_date":0,
 "bad_url":0,
-"duplicate":62,
+"duplicate":56,
 "over_cap":0,
-"kept":44
+"kept":47
 },
 "jobs":[
+{
+"title":"Project Manager (Airports)",
+"employer":"Aecon",
+"city":"Mississauga",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-11",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Mississauga-Project-Manager-%28Airports%29-ON/607980417/",
+"id":"acda5e49c8"
+},
+{
+"title":"Superintendent",
+"employer":"Aecon",
+"city":"Hamilton",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Hamilton-Superintendent-ON/606951217/",
+"id":"67293d430a"
+},
+{
+"title":"Sr. Project Coordinator",
+"employer":"Aecon",
+"city":"Pickering",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Pickering-Sr_-Project-Coordinator-ON/600922617/",
+"id":"09867c6bba"
+},
+{
+"title":"Sr. Manager, Project",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Sr_-Manager%2C-Project-ON/606063717/",
+"id":"f05e9b5a96"
+},
+{
+"title":"Project Coordinator (North Vancouver)",
+"employer":"Aecon",
+"city":"Vancouver",
+"prov":"BC",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Vancouver-Project-Coordinator-%28North-Vancouver%29-Brit/608860917/",
+"id":"2a666bac1d"
+},
+{
+"title":"Planner",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Planner-ON/606956717/",
+"id":"48e5adc1fd"
+},
+{
+"title":"Cost Control Manager - Go Rail Expansion (ONxpress)",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Cost-Control-Manager-Go-Rail-Expansion-%28ONxpress%29-ON/607946217/",
+"id":"b33a7f2c04"
+},
+{
+"title":"Coordinator, Project (Airports)",
+"employer":"Aecon",
+"city":"Mississauga",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Mississauga-Coordinator%2C-Project-%28Airports%29-ON/607948917/",
+"id":"ff48abc319"
+},
+{
+"title":"Construction Coordinator",
+"employer":"Aecon",
+"city":"Scarborough",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/stconnect/job/Scarborough-Construction-Coordinator-ON/607952717/",
+"id":"93f2f32177"
+},
+{
+"title":"Co-op, Project Coordinator (Scarborough)",
+"employer":"Aecon",
+"city":"Scarborough",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Scarborough-Co-op%2C-Project-Coordinator-%28Scarborough%29-ON/606957517/",
+"id":"570432195d"
+},
+{
+"title":"Co-op, Project Coordinator",
+"employer":"Aecon",
+"city":"Ohsweken",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-10",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Ohsweken-Co-op%2C-Project-Coordinator-ON/606072617/",
+"id":"737312b598"
+},
 {
 "title":"Project Coordinator",
 "employer":"Aecon",
@@ -99,18 +231,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/ONxpress/job/Toronto-Project-Coordinator-ON/608834617/",
 "id":"fe48258513"
-},
-{
-"title":"Construction Manager - AOTHR",
-"employer":"Aecon",
-"city":"Barrie",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-09",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Barrie-Construction-Manager-AOTHR-ON/604462717/",
-"id":"aa7cbb38ad"
 },
 {
 "title":"Civil Project Manager",
@@ -221,30 +341,6 @@
 "id":"1746d444e0"
 },
 {
-"title":"Project Engineer, Fabrication",
-"employer":"Aecon",
-"city":"Brantford",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-07",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Brantford-Project-Engineer%2C-Fabrication-ON/599155517/",
-"id":"a9f81c1529"
-},
-{
-"title":"Manager, Project",
-"employer":"Aecon",
-"city":"Vancouver",
-"prov":"BC",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-07",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Vancouver-Manager%2C-Project-Brit/608739017/",
-"id":"1998ee2109"
-},
-{
 "title":"EHS Advisor - AOTHR",
 "employer":"Aecon",
 "city":"Kawartha Lakes",
@@ -281,18 +377,6 @@
 "id":"fa262e400c"
 },
 {
-"title":"Superintendent",
-"employer":"Aecon",
-"city":"Hamilton",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-06",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Hamilton-Superintendent-ON/605983117/",
-"id":"2125490bd8"
-},
-{
 "title":"Senior Superintendent",
 "employer":"Aecon",
 "city":"Scarborough",
@@ -315,30 +399,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/North-York-Construction-Manager-%28YNSE%29-ON/605171117/",
 "id":"92f2c94819"
-},
-{
-"title":"Project Coordinator",
-"employer":"Aecon",
-"city":"Niverville",
-"prov":"MB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-05",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Niverville-Project-Coordinator-MB/607838817/",
-"id":"b3d1dfdd77"
-},
-{
-"title":"Project Coordinator",
-"employer":"Aecon",
-"city":"Gibbons",
-"prov":"AB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-05",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Gibbons-Project-Coordinator-AB/607838717/",
-"id":"d1f066f2e2"
 },
 {
 "title":"Manager, EHS",
@@ -387,18 +447,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Hamilton-Advisor%2C-EHS-ON/608634717/",
 "id":"a8b975f086"
-},
-{
-"title":"Manager, EHS",
-"employer":"Aecon",
-"city":"Calgary",
-"prov":"AB",
-"region":"CA",
-"track":"OHS",
-"posted":"2026-12-02",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Calgary-Manager%2C-EHS-AB/607670917/",
-"id":"cf5bf5cd9b"
 },
 {
 "title":"EHS Advisor - Night Shift",
@@ -535,19 +583,6 @@
 {
 "title":"Health & Safety Advisor",
 "employer":"Ontario Power Generation",
-"city":"Niagara",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-11-19",
-"source":"Ontario Power Generation careers (RSS feed)",
-"url":"https://jobs.opg.com/job/Niagara-Health-&-Safety-Advisor-ON-L2E-6S4/608203817/",
-"attr":"opg",
-"id":"2e998bf354"
-},
-{
-"title":"Health & Safety Advisor",
-"employer":"Ontario Power Generation",
 "city":"Timmins",
 "prov":"ON",
 "region":"ON",
@@ -557,6 +592,19 @@
 "url":"https://jobs.opg.com/job/Timmins-Health-&-Safety-Advisor-ON-P4N-7C0/608204117/",
 "attr":"opg",
 "id":"ab181aa75a"
+},
+{
+"title":"Health & Safety Advisor",
+"employer":"Ontario Power Generation",
+"city":"Niagara",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-11-19",
+"source":"Ontario Power Generation careers (RSS feed)",
+"url":"https://jobs.opg.com/job/Niagara-Health-&-Safety-Advisor-ON-L2E-6S4/608203817/",
+"attr":"opg",
+"id":"2e998bf354"
 },
 {
 "title":"VDC Coordinator",
@@ -573,18 +621,6 @@
 {
 "title":"Superintendent",
 "employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-17",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
-"id":"717e57681d"
-},
-{
-"title":"Superintendent",
-"employer":"Aecon",
 "city":"Calgary",
 "prov":"AB",
 "region":"CA",
@@ -593,6 +629,18 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Calgary-Superintendent-AB/604664817/",
 "id":"730c1bb0bc"
+},
+{
+"title":"Superintendent",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-11-17",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
+"id":"717e57681d"
 },
 {
 "title":"Superintendent",
@@ -605,18 +653,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000161159290",
 "id":"786c56cb44"
-},
-{
-"title":"Sr. Manager, Project",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-11",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Sr_-Manager%2C-Project-ON/606063717/",
-"id":"f05e9b5a96"
 }
 ]
 }
