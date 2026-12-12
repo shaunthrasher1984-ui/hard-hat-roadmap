@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "timezone": "America/Toronto",
-  "generated_at": "2026-12-10T22:25:10-05:00",
+  "generated_at": "2026-12-11T22:22:05-05:00",
   "pages": {
     "home": {
       "date": "2026-12-10",
@@ -76,7 +76,7 @@
       "source": "posts.json"
     },
     "live": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "jobs-live.json"
     },
     "internships": {
