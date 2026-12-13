@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-12-12T03:22:04Z",
+"generated_at":"2026-12-13T02:00:23Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
-"OHS":10,
-"CM":33
+"OHS":9,
+"CM":32
 },
 "sources":[
 {
@@ -30,13 +30,13 @@
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":295,
-"kept":32
+"kept":30
 },
 {
 "id":"opg",
 "name":"Ontario Power Generation careers (RSS feed)",
 "status":"ok",
-"fetched":166,
+"fetched":148,
 "kept":2
 },
 {
@@ -76,16 +76,16 @@
 }
 },
 "filter_stats":{
-"in":522,
-"not_canada":100,
-"no_track":274,
+"in":504,
+"not_canada":87,
+"no_track":270,
 "blocked":0,
 "too_old":25,
 "bad_date":0,
 "bad_url":0,
-"duplicate":80,
+"duplicate":81,
 "over_cap":0,
-"kept":43
+"kept":41
 },
 "jobs":[
 {
@@ -353,18 +353,6 @@
 "id":"fa262e400c"
 },
 {
-"title":"Senior Superintendent",
-"employer":"Aecon",
-"city":"Scarborough",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-06",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Scarborough-Senior-Superintendent-ON/606910417/",
-"id":"89fee608b8"
-},
-{
 "title":"Construction Manager (YNSE)",
 "employer":"Aecon",
 "city":"North York",
@@ -423,18 +411,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Hamilton-Advisor%2C-EHS-ON/608634717/",
 "id":"a8b975f086"
-},
-{
-"title":"EHS Advisor - Night Shift",
-"employer":"Aecon",
-"city":"Pickering",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-12-02",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Pickering-EHS-Advisor-Night-Shift-ON/607682317/",
-"id":"e619b916c5"
 },
 {
 "title":"Assistant Superintendent",
