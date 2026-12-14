@@ -433,6 +433,18 @@
       "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881853",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-14-ccohs-business-case-hs",
+      "date": "2026-12-14",
+      "track": "OHS",
+      "type": "free_training",
+      "title": "Business Case for Health and Safety (free e-course)",
+      "org": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+      "summary": "A free 30 minute online course on why proactive workplace safety pays off and the key elements of a health and safety program.",
+      "url": "https://www.ccohs.ca/products/courses/busn_case/",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
