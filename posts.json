@@ -469,6 +469,18 @@
       "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914277",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-16-bluebeam-academic",
+      "date": "2026-12-16",
+      "track": "CM",
+      "type": "free_training",
+      "title": "Bluebeam free academic subscription and training",
+      "org": "Bluebeam",
+      "summary": "Students in credit courses can get a free one-year Bluebeam subscription and learn PDF markups, measurements and quantity takeoffs through Bluebeam University.",
+      "url": "https://bluebeam.com/community/academic/",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
