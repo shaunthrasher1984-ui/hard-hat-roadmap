@@ -480,7 +480,8 @@
       "summary": "Students in credit courses can get a free one-year Bluebeam subscription and learn PDF markups, measurements and quantity takeoffs through Bluebeam University.",
       "url": "https://bluebeam.com/community/academic/",
       "end_date": "",
-      "status": "open"
+      "status": "open",
+      "resource_id": "r123"
     }
   ]
 }
