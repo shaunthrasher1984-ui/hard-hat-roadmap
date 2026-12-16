@@ -482,6 +482,18 @@
       "end_date": "",
       "status": "open",
       "resource_id": "r123"
+    },
+    {
+      "id": "p-2026-12-16-ccohs-climate-change-workplace",
+      "date": "2026-12-16",
+      "track": "OHS",
+      "type": "free_training",
+      "title": "Climate Change: Workplace Impacts (free e-course)",
+      "org": "CCOHS",
+      "summary": "A free 30-minute course on how extreme heat, cold, storms and smoke create workplace hazards and how to plan controls and emergency response.",
+      "url": "https://www.ccohs.ca/products/courses/climate-change-impacts/",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
