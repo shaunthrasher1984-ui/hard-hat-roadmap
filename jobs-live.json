@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-12-17T16:33:10Z",
+"generated_at":"2026-12-18T16:14:44Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
-"OHS":10,
-"CM":37
+"OHS":13,
+"CM":39
 },
 "sources":[
 {
@@ -23,20 +23,20 @@
 "name":"Chandos careers (SmartRecruiters Posting API)",
 "status":"ok",
 "fetched":64,
-"kept":13
+"kept":14
 },
 {
 "id":"aecon",
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":295,
-"kept":32
+"kept":36
 },
 {
 "id":"opg",
 "name":"Ontario Power Generation careers (RSS feed)",
 "status":"ok",
-"fetched":162,
+"fetched":156,
 "kept":2
 },
 {
@@ -76,29 +76,151 @@
 }
 },
 "filter_stats":{
-"in":521,
-"not_canada":58,
-"no_track":308,
+"in":515,
+"not_canada":64,
+"no_track":266,
 "blocked":0,
 "too_old":23,
 "bad_date":0,
 "bad_url":0,
-"duplicate":85,
+"duplicate":110,
 "over_cap":0,
-"kept":47
+"kept":52
 },
 "jobs":[
 {
-"title":"[New to Nuclear] Project Coordinator",
+"title":"Superintendent, Civil/Structural Welding",
 "employer":"Aecon",
-"city":"Kincardine",
+"city":"Bowmanville",
 "prov":"ON",
 "region":"ON",
 "track":"CM",
-"posted":"2026-12-17",
+"posted":"2026-12-18",
 "source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Kincardine-New-to-Nuclear-Project-Coordinator-ON/602009517/",
-"id":"ca3291b5d7"
+"url":"https://jobs.aecon.com/job/Bowmanville-Superintendent%2C-CivilStructural-Welding-ON/605478317/",
+"id":"cab348329a"
+},
+{
+"title":"Project Engineer",
+"employer":"Aecon",
+"city":"Cambridge",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-18",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Cambridge-Project-Engineer-ON/607247717/",
+"id":"2c4b1d9d17"
+},
+{
+"title":"Project Coordinator - Co op",
+"employer":"Aecon",
+"city":"Pickering",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-18",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Pickering-Project-Coordinator-Co-op-ON/609115917/",
+"id":"0b1b8b910d"
+},
+{
+"title":"Project Coordinator",
+"employer":"Chandos",
+"city":"Ottawa",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-18",
+"source":"Chandos careers (SmartRecruiters Posting API)",
+"url":"https://jobs.smartrecruiters.com/Chandos/744000167905447",
+"id":"24e16b1f5c"
+},
+{
+"title":"Health & Safety Manager - Tunnel & SEM",
+"employer":"Aecon",
+"city":"Scarborough",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-18",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/stconnect/job/Scarborough-Health-&-Safety-Manager-Tunnel-&-SEM-ON/607220517/",
+"id":"a3166d6af6"
+},
+{
+"title":"Health & Safety Advisor",
+"employer":"Ontario Power Generation",
+"city":"Timmins",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-18",
+"source":"Ontario Power Generation careers (RSS feed)",
+"url":"https://jobs.opg.com/job/Timmins-Health-&-Safety-Advisor-ON-P4N-7C0/608204117/",
+"attr":"opg",
+"id":"ab181aa75a"
+},
+{
+"title":"Health & Safety Advisor",
+"employer":"Ontario Power Generation",
+"city":"Niagara",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-18",
+"source":"Ontario Power Generation careers (RSS feed)",
+"url":"https://jobs.opg.com/job/Niagara-Health-&-Safety-Advisor-ON-L2E-6S4/608203817/",
+"attr":"opg",
+"id":"2e998bf354"
+},
+{
+"title":"General Superintendent - Civil",
+"employer":"Aecon",
+"city":"Bowmanville",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-18",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Bowmanville-General-Superintendent-Civil-ON/605478517/",
+"id":"069b36e11f"
+},
+{
+"title":"EHS Advisor (Contract)",
+"employer":"Aecon",
+"city":"Fort Saskatchewan",
+"prov":"AB",
+"region":"CA",
+"track":"OHS",
+"posted":"2026-12-18",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Fort-Saskatchewan-EHS-Advisor-%28Contract%29-AB/605549817/",
+"id":"8b2b65adb9"
+},
+{
+"title":"E&I Workface Planner",
+"employer":"Aecon",
+"city":"Edmonton",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-18",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Edmonton-E&I-Workface-Planner-AB/609120717/",
+"id":"0289412f18"
+},
+{
+"title":"Cost Controller",
+"employer":"Aecon",
+"city":"Oshawa",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-18",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Oshawa-Cost-Controller-ON/608195217/",
+"id":"93d5f9f697"
 },
 {
 "title":"Site Superintendent",
@@ -137,6 +259,18 @@
 "id":"fad1da042c"
 },
 {
+"title":"EHS Co-op",
+"employer":"Aecon",
+"city":"Pickering",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-17",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Pickering-EHS-Co-op-ON/609083517/",
+"id":"94ccf2baa0"
+},
+{
 "title":"Civil Construction Manager",
 "employer":"Aecon",
 "city":"Bowmanville",
@@ -151,18 +285,6 @@
 {
 "title":"Superintendent",
 "employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-16",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
-"id":"717e57681d"
-},
-{
-"title":"Superintendent",
-"employer":"Aecon",
 "city":"Calgary",
 "prov":"AB",
 "region":"CA",
@@ -171,6 +293,18 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Calgary-Superintendent-AB/604664817/",
 "id":"730c1bb0bc"
+},
+{
+"title":"Superintendent",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-16",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
+"id":"717e57681d"
 },
 {
 "title":"Superintendent",
@@ -365,18 +499,6 @@
 "id":"9815a0b193"
 },
 {
-"title":"Coordonnateur de projet",
-"employer":"Aecon",
-"city":"Contrecoeur",
-"prov":"QC",
-"region":"QC",
-"track":"CM",
-"posted":"2026-12-14",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Contrecoeur-Coordonnateur-de-projet-Qu%C3%A9b/608947917/",
-"id":"43e184a027"
-},
-{
 "title":"Coordinator, Project",
 "employer":"Aecon",
 "city":"Contrecoeur",
@@ -387,18 +509,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Contrecoeur-Coordinator%2C-Project-Queb/608948017/",
 "id":"032147a36a"
-},
-{
-"title":"Coordinator, Project (Scarborough)",
-"employer":"Aecon",
-"city":"Scarborough",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-12",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Scarborough-Coordinator%2C-Project-%28Scarborough%29-ON/608011217/",
-"id":"67a8a3636b"
 },
 {
 "title":"Advisor, EHS",
@@ -423,18 +533,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000166677599",
 "id":"f459c52ae3"
-},
-{
-"title":"Superintendent",
-"employer":"Aecon",
-"city":"Hamilton",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-10",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Hamilton-Superintendent-ON/606951217/",
-"id":"67293d430a"
 },
 {
 "title":"Sr. Manager, Project",
@@ -483,18 +581,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Kawartha-Lakes-EHS-Advisor-AOTHR-ON/604352917/",
 "id":"7417e4c51d"
-},
-{
-"title":"Construction Manager (YNSE)",
-"employer":"Aecon",
-"city":"North York",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-06",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/North-York-Construction-Manager-%28YNSE%29-ON/605171117/",
-"id":"92f2c94819"
 },
 {
 "title":"Senior Estimator",
@@ -615,32 +701,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000163518038",
 "id":"a9e4fbfaf7"
-},
-{
-"title":"Health & Safety Advisor",
-"employer":"Ontario Power Generation",
-"city":"Niagara",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-11-19",
-"source":"Ontario Power Generation careers (RSS feed)",
-"url":"https://jobs.opg.com/job/Niagara-Health-&-Safety-Advisor-ON-L2E-6S4/608203817/",
-"attr":"opg",
-"id":"2e998bf354"
-},
-{
-"title":"Health & Safety Advisor",
-"employer":"Ontario Power Generation",
-"city":"Timmins",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-11-19",
-"source":"Ontario Power Generation careers (RSS feed)",
-"url":"https://jobs.opg.com/job/Timmins-Health-&-Safety-Advisor-ON-P4N-7C0/608204117/",
-"attr":"opg",
-"id":"ab181aa75a"
 },
 {
 "title":"VDC Coordinator",
