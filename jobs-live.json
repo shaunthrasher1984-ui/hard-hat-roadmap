@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-12-18T16:14:44Z",
+"generated_at":"2026-12-19T15:28:41Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
 "OHS":13,
-"CM":39
+"CM":34
 },
 "sources":[
 {
@@ -22,21 +22,21 @@
 "id":"chandos",
 "name":"Chandos careers (SmartRecruiters Posting API)",
 "status":"ok",
-"fetched":64,
-"kept":14
+"fetched":65,
+"kept":13
 },
 {
 "id":"aecon",
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
-"fetched":295,
-"kept":36
+"fetched":294,
+"kept":32
 },
 {
 "id":"opg",
 "name":"Ontario Power Generation careers (RSS feed)",
 "status":"ok",
-"fetched":156,
+"fetched":141,
 "kept":2
 },
 {
@@ -76,18 +76,66 @@
 }
 },
 "filter_stats":{
-"in":515,
-"not_canada":64,
-"no_track":266,
+"in":500,
+"not_canada":109,
+"no_track":254,
 "blocked":0,
-"too_old":23,
+"too_old":24,
 "bad_date":0,
 "bad_url":0,
-"duplicate":110,
+"duplicate":66,
 "over_cap":0,
-"kept":52
+"kept":47
 },
 "jobs":[
+{
+"title":"Site Project Manager",
+"employer":"Aecon",
+"city":"Chalk River",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-19",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Chalk-River-Site-Project-Manager-ON/602069017/",
+"id":"03ea66413a"
+},
+{
+"title":"Project Controls Manager",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-19",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Project-Controls-Manager-ON/605520117/",
+"id":"418e9fbd67"
+},
+{
+"title":"Planning Manager",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-19",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Planning-Manager-ON/605520417/",
+"id":"a1f45a9a28"
+},
+{
+"title":"EHS Advisor",
+"employer":"Aecon",
+"city":"Cambridge",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-19",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Cambridge-EHS-Advisor-ON/607263417/",
+"id":"e32a667a3b"
+},
 {
 "title":"Superintendent, Civil/Structural Welding",
 "employer":"Aecon",
@@ -111,18 +159,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Cambridge-Project-Engineer-ON/607247717/",
 "id":"2c4b1d9d17"
-},
-{
-"title":"Project Coordinator - Co op",
-"employer":"Aecon",
-"city":"Pickering",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-18",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Pickering-Project-Coordinator-Co-op-ON/609115917/",
-"id":"0b1b8b910d"
 },
 {
 "title":"Project Coordinator",
@@ -235,30 +271,6 @@
 "id":"18e023fadc"
 },
 {
-"title":"Project Manager - YNSE",
-"employer":"Aecon",
-"city":"North York",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-17",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/North-York-Project-Manager-YNSE-ON/602942517/",
-"id":"46fab079ee"
-},
-{
-"title":"Project Administrator",
-"employer":"Aecon",
-"city":"Gibbons",
-"prov":"AB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-17",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Gibbons-Project-Administrator-AB/608138417/",
-"id":"fad1da042c"
-},
-{
 "title":"EHS Co-op",
 "employer":"Aecon",
 "city":"Pickering",
@@ -285,18 +297,6 @@
 {
 "title":"Superintendent",
 "employer":"Aecon",
-"city":"Calgary",
-"prov":"AB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-16",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Calgary-Superintendent-AB/604664817/",
-"id":"730c1bb0bc"
-},
-{
-"title":"Superintendent",
-"employer":"Aecon",
 "city":"Toronto",
 "prov":"ON",
 "region":"ON",
@@ -305,6 +305,18 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
 "id":"717e57681d"
+},
+{
+"title":"Superintendent",
+"employer":"Aecon",
+"city":"Calgary",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-16",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Calgary-Superintendent-AB/604664817/",
+"id":"730c1bb0bc"
 },
 {
 "title":"Superintendent",
@@ -403,30 +415,6 @@
 "id":"1de611fffa"
 },
 {
-"title":"Jr. Project Coordinator, Electrical",
-"employer":"Aecon",
-"city":"Saskatoon",
-"prov":"SK",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-15",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Saskatoon-Jr_-Project-Coordinator%2C-Electrical-SK/609013917/",
-"id":"2eee48440a"
-},
-{
-"title":"Jr. Project Coordinator (Mechanical or Civil)",
-"employer":"Aecon",
-"city":"Saskatoon",
-"prov":"SK",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-15",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Saskatoon-Jr_-Project-Coordinator-%28Mechanical-or-Civil%29-SK/609014017/",
-"id":"5f64f669c6"
-},
-{
 "title":"EHS Coordinator - AOTHR",
 "employer":"Aecon",
 "city":"Kawartha Lakes",
@@ -449,18 +437,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Scarborough-Coordinator%2C-EHS-ON/608082217/",
 "id":"d803fe96f9"
-},
-{
-"title":"Assistant Project Manager- Major Civils",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-15",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/ONxpress/job/Toronto-Assistant-Project-Manager-Major-Civils-ON/608050517/",
-"id":"1e3563850a"
 },
 {
 "title":"Site Manager",
@@ -571,18 +547,6 @@
 "id":"1746d444e0"
 },
 {
-"title":"EHS Advisor - AOTHR",
-"employer":"Aecon",
-"city":"Kawartha Lakes",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-12-07",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Kawartha-Lakes-EHS-Advisor-AOTHR-ON/604352917/",
-"id":"7417e4c51d"
-},
-{
 "title":"Senior Estimator",
 "employer":"Chandos",
 "city":"Edmonton",
@@ -593,18 +557,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000165122029",
 "id":"5cb2473bdb"
-},
-{
-"title":"Assistant Superintendent",
-"employer":"Aecon",
-"city":"North York",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-02",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/North-York-Assistant-Superintendent-ON/607698817/",
-"id":"8b775ec3d6"
 },
 {
 "title":"Senior Project Manager",
@@ -701,18 +653,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000163518038",
 "id":"a9e4fbfaf7"
-},
-{
-"title":"VDC Coordinator",
-"employer":"Chandos",
-"city":"Mississauga",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-18",
-"source":"Chandos careers (SmartRecruiters Posting API)",
-"url":"https://jobs.smartrecruiters.com/Chandos/744000162292639",
-"id":"6a77d4cdc3"
 }
 ]
 }
