@@ -1,10 +1,10 @@
 {
 "schema":1,
-"generated_at":"2026-12-19T15:28:41Z",
+"generated_at":"2026-12-20T15:41:36Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
-"OHS":13,
+"OHS":14,
 "CM":34
 },
 "sources":[
@@ -30,13 +30,13 @@
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":294,
-"kept":32
+"kept":33
 },
 {
 "id":"opg",
 "name":"Ontario Power Generation careers (RSS feed)",
 "status":"ok",
-"fetched":141,
+"fetched":129,
 "kept":2
 },
 {
@@ -76,18 +76,102 @@
 }
 },
 "filter_stats":{
-"in":500,
-"not_canada":109,
-"no_track":254,
+"in":488,
+"not_canada":35,
+"no_track":282,
 "blocked":0,
 "too_old":24,
 "bad_date":0,
 "bad_url":0,
-"duplicate":66,
+"duplicate":99,
 "over_cap":0,
-"kept":47
+"kept":48
 },
 "jobs":[
+{
+"title":"Safety Advisor",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-20",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/ONxpress/job/Toronto-Safety-Advisor-ON/607316017/",
+"id":"ea6065c042"
+},
+{
+"title":"Project Manager, Design and Technical",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-20",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/ONxpress/job/Toronto-Project-Manager%2C-Design-and-Technical-ON/606420717/",
+"id":"bced2fad28"
+},
+{
+"title":"Project Manager - Mechanical",
+"employer":"Aecon",
+"city":"Bowmanville",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-20",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Bowmanville-Project-Manager-Mechanical-ON/604760117/",
+"id":"ce9462a3fa"
+},
+{
+"title":"Project Controls Manager",
+"employer":"Aecon",
+"city":"Cambridge",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-20",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Cambridge-Project-Controls-Manager-ON/597976517/",
+"id":"cf172eb240"
+},
+{
+"title":"Project Controls Coordinator",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-20",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Project-Controls-Coordinator-ON/607323017/",
+"id":"e2bc8ca280"
+},
+{
+"title":"Lifting & Rigging Superintendent - Future Opportunities",
+"employer":"Aecon",
+"city":"Barrie",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-20",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Barrie-Lifting-&-Rigging-Superintendent-Future-Opportunities-ON/604754017/",
+"id":"bf3d67bb1b"
+},
+{
+"title":"Chief Safety Officer - Scarborough Subway Extension (STC)",
+"employer":"Aecon",
+"city":"Scarborough",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-20",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Scarborough-Chief-Safety-Officer-Scarborough-Subway-Extension-%28STC%29-ON/607329617/",
+"id":"64ae8a75c7"
+},
 {
 "title":"Site Project Manager",
 "employer":"Aecon",
@@ -111,18 +195,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Toronto-Project-Controls-Manager-ON/605520117/",
 "id":"418e9fbd67"
-},
-{
-"title":"Planning Manager",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-19",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Planning-Manager-ON/605520417/",
-"id":"a1f45a9a28"
 },
 {
 "title":"EHS Advisor",
@@ -171,18 +243,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000167905447",
 "id":"24e16b1f5c"
-},
-{
-"title":"Health & Safety Manager - Tunnel & SEM",
-"employer":"Aecon",
-"city":"Scarborough",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-12-18",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/stconnect/job/Scarborough-Health-&-Safety-Manager-Tunnel-&-SEM-ON/607220517/",
-"id":"a3166d6af6"
 },
 {
 "title":"Health & Safety Advisor",
@@ -331,18 +391,6 @@
 "id":"dc5fe7a7bc"
 },
 {
-"title":"Sr. Scheduler",
-"employer":"Aecon",
-"city":"Bowmanville",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-16",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Bowmanville-Sr_-Scheduler-ON/607140817/",
-"id":"dc8a706e56"
-},
-{
 "title":"Sr. EHS Advisor",
 "employer":"Aecon",
 "city":"Pickering",
@@ -389,30 +437,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000167439369",
 "id":"b737b0980d"
-},
-{
-"title":"Project Manager",
-"employer":"Aecon",
-"city":"Bowmanville",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-15",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Bowmanville-Project-Manager-ON/601912017/",
-"id":"7da4708ee8"
-},
-{
-"title":"Project Controls Coordinator",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-15",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Project-Controls-Coordinator-ON/605451017/",
-"id":"1de611fffa"
 },
 {
 "title":"EHS Coordinator - AOTHR",
@@ -473,18 +497,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000167025220",
 "id":"9815a0b193"
-},
-{
-"title":"Coordinator, Project",
-"employer":"Aecon",
-"city":"Contrecoeur",
-"prov":"QC",
-"region":"QC",
-"track":"CM",
-"posted":"2026-12-14",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Contrecoeur-Coordinator%2C-Project-Queb/608948017/",
-"id":"032147a36a"
 },
 {
 "title":"Advisor, EHS",
