@@ -518,6 +518,18 @@
       "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?toggleLanguage=en&poster=2475667",
       "end_date": "2026-12-23",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-21-pmi-free-courses",
+      "date": "2026-12-21",
+      "track": "CM",
+      "type": "free_training",
+      "title": "PMI Free Project Management Online Courses (including Kickoff)",
+      "org": "Project Management Institute (PMI)",
+      "summary": "Free online project management courses from PMI, including the 45-minute Kickoff course and toolkit for building core project skills.",
+      "url": "https://www.pmi.org/learning/free-online-courses",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
