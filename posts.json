@@ -530,6 +530,18 @@
       "url": "https://www.pmi.org/learning/free-online-courses",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-21-wsps-free-awareness-training",
+      "date": "2026-12-21",
+      "track": "OHS",
+      "type": "free_training",
+      "title": "Free Basic Health & Safety Awareness Training for Supervisors and Workers",
+      "org": "Workplace Safety & Prevention Services (WSPS)",
+      "summary": "Free, self-paced online Worker and Supervisor awareness courses in four languages, referenced by Ontario's MLITSD to meet O. Reg. 297/13 after the ministry retired its old eLearning modules.",
+      "url": "https://www.wsps.ca/important-updates/free-h-s-awareness-training-for-supervisors-and-workers-dec-3",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
