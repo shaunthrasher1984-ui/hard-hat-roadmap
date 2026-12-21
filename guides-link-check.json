@@ -1,10 +1,31 @@
 {
   "schema": 1,
-  "checked": "2026-12-15",
-  "checked_at": "2026-12-15T07:18:54Z",
+  "checked": "2026-12-21",
+  "checked_at": "2026-12-21T19:46:00Z",
   "total": 111,
-  "ok": 103,
+  "ok": 97,
   "broken": [
+    {
+      "url": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/2488/ON",
+      "status": 0,
+      "final": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/2488/ON",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "url": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/297568/ON",
+      "status": 0,
+      "final": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/297568/ON",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://www.jobbank.gc.ca/marketreport/requirements/17428/ON",
+      "status": 0,
+      "final": "https://www.jobbank.gc.ca/marketreport/requirements/17428/ON",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/22914/ON",
       "status": 0,
@@ -13,16 +34,23 @@
       "error": "URLError: <urlopen error timed out>"
     },
     {
-      "url": "https://www.jobbank.gc.ca/marketreport/requirements/27307/ON",
+      "url": "https://www.jobbank.gc.ca/marketreport/requirements/24320/ON",
       "status": 0,
-      "final": "https://www.jobbank.gc.ca/marketreport/requirements/27307/ON",
+      "final": "https://www.jobbank.gc.ca/marketreport/requirements/24320/ON",
       "ok": false,
       "error": "URLError: <urlopen error timed out>"
     },
     {
-      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/22699/ON",
+      "url": "https://www.jobbank.gc.ca/marketreport/requirements/297568/ON",
       "status": 0,
-      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/22699/ON",
+      "final": "https://www.jobbank.gc.ca/marketreport/requirements/297568/ON",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/17414/ON",
+      "status": 0,
+      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/17414/ON",
       "ok": false,
       "error": "URLError: <urlopen error timed out>"
     },
@@ -34,6 +62,13 @@
       "error": "URLError: <urlopen error timed out>"
     },
     {
+      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/2488/ON",
+      "status": 0,
+      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/2488/ON",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/27307/ON",
       "status": 0,
       "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/27307/ON",
@@ -41,9 +76,16 @@
       "error": "URLError: <urlopen error timed out>"
     },
     {
-      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/277/ON",
+      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/27324/ON",
       "status": 0,
-      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/277/ON",
+      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/27324/ON",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/297108/ON",
+      "status": 0,
+      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/297108/ON",
       "ok": false,
       "error": "URLError: <urlopen error timed out>"
     },
@@ -282,7 +324,7 @@
     {
       "url": "https://www.ihsa.ca/Training/Course-List",
       "status": 200,
-      "final": "https://www.ihsa.ca/",
+      "final": "https://www.ihsa.ca/Training/Training-Course-List.aspx",
       "ok": true
     },
     {
@@ -353,9 +395,10 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/2488/ON",
-      "status": 200,
+      "status": 0,
       "final": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/2488/ON",
-      "ok": true
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/27307/ON",
@@ -371,9 +414,10 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/297568/ON",
-      "status": 200,
+      "status": 0,
       "final": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/297568/ON",
-      "ok": true
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/outlook-occupation/3273/ON",
@@ -395,9 +439,10 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/17428/ON",
-      "status": 200,
+      "status": 0,
       "final": "https://www.jobbank.gc.ca/marketreport/requirements/17428/ON",
-      "ok": true
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/22380/ON",
@@ -426,9 +471,10 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/24320/ON",
-      "status": 200,
+      "status": 0,
       "final": "https://www.jobbank.gc.ca/marketreport/requirements/24320/ON",
-      "ok": true
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/24323/ON",
@@ -450,10 +496,9 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/27307/ON",
-      "status": 0,
+      "status": 200,
       "final": "https://www.jobbank.gc.ca/marketreport/requirements/27307/ON",
-      "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "ok": true
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/27324/ON",
@@ -463,9 +508,10 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/297568/ON",
-      "status": 200,
+      "status": 0,
       "final": "https://www.jobbank.gc.ca/marketreport/requirements/297568/ON",
-      "ok": true
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/requirements/3273/ON",
@@ -481,9 +527,10 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/17414/ON",
-      "status": 200,
+      "status": 0,
       "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/17414/ON",
-      "ok": true
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/22380/ON",
@@ -499,10 +546,9 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/22699/ON",
-      "status": 0,
+      "status": 200,
       "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/22699/ON",
-      "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "ok": true
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/22914/ON",
@@ -531,9 +577,10 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/2488/ON",
-      "status": 200,
+      "status": 0,
       "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/2488/ON",
-      "ok": true
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/27307/ON",
@@ -544,22 +591,23 @@
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/27324/ON",
-      "status": 200,
-      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/27324/ON",
-      "ok": true
-    },
-    {
-      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/277/ON",
       "status": 0,
-      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/277/ON",
+      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/27324/ON",
       "ok": false,
       "error": "URLError: <urlopen error timed out>"
     },
     {
-      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/297108/ON",
+      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/277/ON",
       "status": 200,
-      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/297108/ON",
+      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/277/ON",
       "ok": true
+    },
+    {
+      "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/297108/ON",
+      "status": 0,
+      "final": "https://www.jobbank.gc.ca/marketreport/wages-occupation/297108/ON",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/297568/ON",
