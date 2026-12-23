@@ -578,6 +578,18 @@
       "url": "https://ottawatoollibrary.com/volunteer/",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-23-sja-medical-first-responders",
+      "date": "2026-12-23",
+      "track": "OHS",
+      "type": "volunteer",
+      "title": "Medical First Responders Program (volunteer)",
+      "org": "St. John Ambulance Canada",
+      "summary": "Volunteer at public events providing first aid and CPR with training provided and existing certifications assessed by local teams.",
+      "url": "https://sja.ca/en/medical-first-responders-program",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
