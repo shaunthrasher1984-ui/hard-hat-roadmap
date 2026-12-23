@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-12-22T17:33:20Z",
+"generated_at":"2026-12-23T17:15:43Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
 "OHS":10,
-"CM":37
+"CM":32
 },
 "sources":[
 {
@@ -22,7 +22,7 @@
 "id":"chandos",
 "name":"Chandos careers (SmartRecruiters Posting API)",
 "status":"ok",
-"fetched":65,
+"fetched":63,
 "kept":13
 },
 {
@@ -30,13 +30,13 @@
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":295,
-"kept":33
+"kept":28
 },
 {
 "id":"opg",
 "name":"Ontario Power Generation careers (RSS feed)",
 "status":"ok",
-"fetched":179,
+"fetched":178,
 "kept":1
 },
 {
@@ -76,29 +76,101 @@
 }
 },
 "filter_stats":{
-"in":539,
-"not_canada":144,
-"no_track":285,
+"in":536,
+"not_canada":90,
+"no_track":312,
 "blocked":0,
 "too_old":24,
 "bad_date":0,
 "bad_url":0,
-"duplicate":39,
+"duplicate":68,
 "over_cap":0,
-"kept":47
+"kept":42
 },
 "jobs":[
 {
-"title":"Sr. Project Coordinator- Pickering and Kincardine Locations",
+"title":"Substations Superintendent",
+"employer":"Aecon",
+"city":"Cambridge",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-23",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Cambridge-Substations-Superintendent-ON/603994817/",
+"id":"316e04a83a"
+},
+{
+"title":"Sr. Project Manager",
+"employer":"Aecon",
+"city":"Saskatoon",
+"prov":"SK",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-23",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Saskatoon-Sr_-Project-Manager-SK/603123917/",
+"id":"a820f9b0d6"
+},
+{
+"title":"Specialist, Project Controls",
+"employer":"Aecon",
+"city":"",
+"prov":"",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-23",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/British-Columbia-Specialist%2C-Project-Controls-Brit/607368317/",
+"id":"84f82d5ba2"
+},
+{
+"title":"Specialist, Project Controls",
+"employer":"Aecon",
+"city":"Bowmanville",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-23",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Bowmanville-Specialist%2C-Project-Controls-ON/609236417/",
+"id":"49913d518c"
+},
+{
+"title":"Project Manager",
+"employer":"Aecon",
+"city":"Tiverton",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-23",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Tiverton-Project-Manager-ON/603124117/",
+"id":"67c77fc4a4"
+},
+{
+"title":"Jr. Project Coordinator Co-op ( May 2027)",
 "employer":"Aecon",
 "city":"Kincardine",
 "prov":"ON",
 "region":"ON",
 "track":"CM",
-"posted":"2026-12-22",
+"posted":"2026-12-23",
 "source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Kincardine-Sr_-Project-Coordinator-Pickering-and-Kincardine-Locations-ON/608297717/",
-"id":"64eb3b24c1"
+"url":"https://jobs.aecon.com/job/Kincardine-Jr_-Project-Coordinator-Co-op-%28-May-2027%29-ON/608345617/",
+"id":"80d68b96c3"
+},
+{
+"title":"Estimating Lead",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-23",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Estimating-Lead-ON/603108817/",
+"id":"d616fac8ee"
 },
 {
 "title":"Project Coordinator - Future Opportunities",
@@ -125,18 +197,6 @@
 "id":"1aee22e6d8"
 },
 {
-"title":"Jr. Estimator",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-22",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Jr_-Estimator-ON/609196117/",
-"id":"318e46ae58"
-},
-{
 "title":"Health & Safety Advisor",
 "employer":"Aecon",
 "city":"Scarborough",
@@ -161,18 +221,6 @@
 "id":"d89664c21a"
 },
 {
-"title":"Assistant Project Manager (Design) - GO Rail Expansion (ONxpress)",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-22",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Assistant-Project-Manager-%28Design%29-GO-Rail-Expansion-%28ONxpress%29-ON/608298617/",
-"id":"2f4781fdfb"
-},
-{
 "title":"Superintendant, Civil (Opportunité future)",
 "employer":"Aecon",
 "city":"Montreal",
@@ -183,66 +231,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Montreal-Superintendant%2C-Civil-%28Opportunit%C3%A9-future%29-Qu%C3%A9b/599621117/",
 "id":"900c414fa1"
-},
-{
-"title":"Project Controls Manager- Kincardine",
-"employer":"Aecon",
-"city":"Kincardine",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-21",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Kincardine-Project-Controls-Manager-Kincardine-ON/605599417/",
-"id":"4768e2de38"
-},
-{
-"title":"Estimateur(trice), électrique",
-"employer":"Aecon",
-"city":"Montreal",
-"prov":"QC",
-"region":"QC",
-"track":"CM",
-"posted":"2026-12-21",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Montreal-Estimateur%28trice%29%2C-%C3%A9lectrique-Qu%C3%A9b/605586217/",
-"id":"3065219622"
-},
-{
-"title":"Estimateur(trice), mécanique",
-"employer":"Aecon",
-"city":"Montreal",
-"prov":"QC",
-"region":"QC",
-"track":"CM",
-"posted":"2026-12-21",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Montreal-Estimateur%28trice%29%2C-m%C3%A9canique-Qu%C3%A9b/605586117/",
-"id":"bb70c54778"
-},
-{
-"title":"Estimateur(trice), Sénior",
-"employer":"Aecon",
-"city":"Montreal",
-"prov":"QC",
-"region":"QC",
-"track":"CM",
-"posted":"2026-12-21",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Montreal-Estimateur%28trice%29%2C-S%C3%A9nior-Qu%C3%A9b/604777017/",
-"id":"9b145da6d3"
-},
-{
-"title":"Estimateur Sénior (Opportunité future)",
-"employer":"Aecon",
-"city":"Montreal",
-"prov":"QC",
-"region":"QC",
-"track":"CM",
-"posted":"2026-12-21",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Montreal-Estimateur-S%C3%A9nior-%28Opportunit%C3%A9-future%29-Qu%C3%A9b/599595417/",
-"id":"e98465d207"
 },
 {
 "title":"Assistant Superintendent",
@@ -305,18 +293,6 @@
 "id":"e32a667a3b"
 },
 {
-"title":"Superintendent, Civil/Structural Welding",
-"employer":"Aecon",
-"city":"Bowmanville",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-18",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Bowmanville-Superintendent%2C-CivilStructural-Welding-ON/605478317/",
-"id":"cab348329a"
-},
-{
 "title":"Project Coordinator",
 "employer":"Chandos",
 "city":"Ottawa",
@@ -342,18 +318,6 @@
 "id":"ab181aa75a"
 },
 {
-"title":"General Superintendent - Civil",
-"employer":"Aecon",
-"city":"Bowmanville",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-18",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Bowmanville-General-Superintendent-Civil-ON/605478517/",
-"id":"069b36e11f"
-},
-{
 "title":"EHS Advisor (Contract)",
 "employer":"Aecon",
 "city":"Fort Saskatchewan",
@@ -364,18 +328,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Fort-Saskatchewan-EHS-Advisor-%28Contract%29-AB/605549817/",
 "id":"8b2b65adb9"
-},
-{
-"title":"E&I Workface Planner",
-"employer":"Aecon",
-"city":"Edmonton",
-"prov":"AB",
-"region":"CA",
-"track":"CM",
-"posted":"2026-12-18",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Edmonton-E&I-Workface-Planner-AB/609120717/",
-"id":"0289412f18"
 },
 {
 "title":"EHS Co-op",
@@ -390,16 +342,16 @@
 "id":"94ccf2baa0"
 },
 {
-"title":"Civil Construction Manager",
+"title":"Superintendent",
 "employer":"Aecon",
-"city":"Bowmanville",
+"city":"Toronto",
 "prov":"ON",
 "region":"ON",
 "track":"CM",
-"posted":"2026-12-17",
+"posted":"2026-12-16",
 "source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Bowmanville-Civil-Construction-Manager-ON/607180217/",
-"id":"54e670c0fd"
+"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
+"id":"717e57681d"
 },
 {
 "title":"Superintendent",
@@ -412,18 +364,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Calgary-Superintendent-AB/604664817/",
 "id":"730c1bb0bc"
-},
-{
-"title":"Superintendent",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-16",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
-"id":"717e57681d"
 },
 {
 "title":"Sr. EHS Advisor",
