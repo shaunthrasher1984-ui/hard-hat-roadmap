@@ -1,11 +1,11 @@
 {
 "schema":1,
-"generated_at":"2026-12-24T17:15:55Z",
+"generated_at":"2026-12-25T17:14:26Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
 "OHS":11,
-"CM":32
+"CM":34
 },
 "sources":[
 {
@@ -23,14 +23,14 @@
 "name":"Chandos careers (SmartRecruiters Posting API)",
 "status":"ok",
 "fetched":63,
-"kept":13
+"kept":12
 },
 {
 "id":"aecon",
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":296,
-"kept":29
+"kept":32
 },
 {
 "id":"opg",
@@ -77,17 +77,41 @@
 },
 "filter_stats":{
 "in":533,
-"not_canada":91,
-"no_track":281,
+"not_canada":76,
+"no_track":268,
 "blocked":0,
-"too_old":24,
+"too_old":25,
 "bad_date":0,
 "bad_url":0,
-"duplicate":94,
+"duplicate":119,
 "over_cap":0,
-"kept":43
+"kept":45
 },
 "jobs":[
+{
+"title":"Coordinator, Project Controls",
+"employer":"Aecon",
+"city":"Calgary",
+"prov":"AB",
+"region":"CA",
+"track":"CM",
+"posted":"2026-12-25",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Calgary-Coordinator%2C-Project-Controls-AB/608420017/",
+"id":"0a041ee90f"
+},
+{
+"title":"Construction Coordinator Co-op",
+"employer":"Aecon",
+"city":"Scarborough",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-25",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/stconnect/job/Scarborough-Construction-Coordinator-Co-op-ON/608409317/",
+"id":"c0a0a5b959"
+},
 {
 "title":"Track Superintendent (Future Opportunities)",
 "employer":"Aecon",
@@ -135,6 +159,18 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Toronto-Specialist%2C-Project-Controls-ON/608372417/",
 "id":"4079071d73"
+},
+{
+"title":"Project Coordinator, Co-op",
+"employer":"Aecon",
+"city":"Hamilton",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-24",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Hamilton-Project-Coordinator%2C-Co-op-ON/609266017/",
+"id":"899b1b7668"
 },
 {
 "title":"Project Coordinator - Piping",
@@ -223,18 +259,6 @@
 {
 "title":"Specialist, Project Controls",
 "employer":"Aecon",
-"city":"Bowmanville",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-23",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Bowmanville-Specialist%2C-Project-Controls-ON/609236417/",
-"id":"49913d518c"
-},
-{
-"title":"Specialist, Project Controls",
-"employer":"Aecon",
 "city":"",
 "prov":"",
 "region":"CA",
@@ -255,6 +279,18 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Tiverton-Project-Manager-ON/603124117/",
 "id":"67c77fc4a4"
+},
+{
+"title":"Project Engineer, Wet Utilities",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-23",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Project-Engineer%2C-Wet-Utilities-ON/609253117/",
+"id":"7e0fc56929"
 },
 {
 "title":"Estimating Lead",
@@ -592,18 +628,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000163915631",
 "id":"a41668da43"
-},
-{
-"title":"Construction Manager (NOC Code 70010)",
-"employer":"Chandos",
-"city":"Ottawa",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-11-24",
-"source":"Chandos careers (SmartRecruiters Posting API)",
-"url":"https://jobs.smartrecruiters.com/Chandos/744000163518038",
-"id":"a9e4fbfaf7"
 }
 ]
 }
