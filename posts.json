@@ -626,6 +626,18 @@
       "url": "https://www.jobs.ca/pomerleau/jobs/project-coordinator-montreal-qc-14666fde39b1",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-28-ccohs-msd-awareness",
+      "date": "2026-12-28",
+      "track": "OHS",
+      "type": "free_training",
+      "title": "Musculoskeletal Disorders (MSDs): Awareness (free e-course)",
+      "org": "CCOHS",
+      "summary": "A free 20 minute CCOHS e-course on spotting and preventing strain and lifting injuries, the most common lost-time injury in Canada.",
+      "url": "https://www.ccohs.ca/products/courses/msd_awareness/",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
