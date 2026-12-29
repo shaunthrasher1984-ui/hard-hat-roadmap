@@ -638,6 +638,19 @@
       "url": "https://www.ccohs.ca/products/courses/msd_awareness/",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-29-procore-learning-certifications",
+      "date": "2026-12-29",
+      "track": "CM",
+      "type": "free_training",
+      "title": "Procore Learning free construction courses and certifications",
+      "org": "Procore",
+      "summary": "Free self-paced construction courses and role-based certifications, including a Project Manager track, that show employers you can use a common jobsite platform.",
+      "url": "https://learn.procore.com/",
+      "end_date": "",
+      "status": "open",
+      "resource_id": "r121"
     }
   ]
 }
