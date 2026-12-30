@@ -1,10 +1,10 @@
 {
 "schema":1,
-"generated_at":"2026-12-29T17:59:27Z",
+"generated_at":"2026-12-30T17:41:00Z",
 "max_age_days":30,
 "cap":150,
 "counts":{
-"OHS":14,
+"OHS":13,
 "CM":34
 },
 "sources":[
@@ -30,7 +30,7 @@
 "name":"Aecon careers (RSS feed)",
 "status":"ok",
 "fetched":296,
-"kept":39
+"kept":38
 },
 {
 "id":"opg",
@@ -77,17 +77,89 @@
 },
 "filter_stats":{
 "in":537,
-"not_canada":55,
+"not_canada":99,
 "no_track":285,
 "blocked":0,
 "too_old":29,
 "bad_date":0,
 "bad_url":0,
-"duplicate":120,
+"duplicate":77,
 "over_cap":0,
-"kept":48
+"kept":47
 },
 "jobs":[
+{
+"title":"Scheduler",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-30",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Scheduler-ON/607639017/",
+"id":"ab3413a566"
+},
+{
+"title":"SEM Superintendent - Concrete Works",
+"employer":"Aecon",
+"city":"Scarborough",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-30",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/stconnect/job/Scarborough-SEM-Superintendent-Concrete-Works-ON/607639217/",
+"id":"c31127db49"
+},
+{
+"title":"Project Manager - Heavy Industrial",
+"employer":"Aecon",
+"city":"Cambridge",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-30",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Cambridge-Project-Manager-Heavy-Industrial-ON/605032817/",
+"id":"23f5347759"
+},
+{
+"title":"Project Engineer- Centre Of Excellence",
+"employer":"Aecon",
+"city":"Cambridge",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-30",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Cambridge-Project-Engineer-Centre-Of-Excellence-ON/607636317/",
+"id":"d36f86bff6"
+},
+{
+"title":"Director, EHS",
+"employer":"Aecon",
+"city":"Hamilton",
+"prov":"ON",
+"region":"ON",
+"track":"OHS",
+"posted":"2026-12-30",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Hamilton-Director%2C-EHS-ON/608547917/",
+"id":"ce091bb1c9"
+},
+{
+"title":"Directeur(trice) Construction (Opportunité future)",
+"employer":"Aecon",
+"city":"Montreal",
+"prov":"QC",
+"region":"QC",
+"track":"CM",
+"posted":"2026-12-30",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Montreal-Directeur%28trice%29-Construction-%28Opportunit%C3%A9-future%29-Qu%C3%A9b/598964717/",
+"id":"03d9ee4e47"
+},
 {
 "title":"Sr. Estimator, Substations",
 "employer":"Aecon",
@@ -207,18 +279,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Toronto-Deputy-Project-Director-ON/603302217/",
 "id":"30399f4ee5"
-},
-{
-"title":"Construction Director",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-29",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Construction-Director-ON/603301517/",
-"id":"c95426e192"
 },
 {
 "title":"Structural Superintendent - Future Opportunities",
@@ -437,54 +497,6 @@
 "id":"72c176a619"
 },
 {
-"title":"Track Superintendent (Future Opportunities)",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-24",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Toronto-Track-Superintendent-%28Future-Opportunities%29-ON/608385217/",
-"id":"3fea29663f"
-},
-{
-"title":"Superintendent - AOTHR",
-"employer":"Aecon",
-"city":"Kawartha Lakes",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-24",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Kawartha-Lakes-Superintendent-AOTHR-ON/603138917/",
-"id":"4e590ef773"
-},
-{
-"title":"Superintendent",
-"employer":"Aecon",
-"city":"Toronto",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-24",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/ONxpress/job/Toronto-Superintendent-ON/607410617/",
-"id":"535f253a21"
-},
-{
-"title":"Project Coordinator - Piping",
-"employer":"Aecon",
-"city":"Oshawa",
-"prov":"ON",
-"region":"ON",
-"track":"CM",
-"posted":"2026-12-24",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Oshawa-Project-Coordinator-Piping-ON/608380417/",
-"id":"1491012a2f"
-},
-{
 "title":"Superintendent",
 "employer":"Aecon",
 "city":"Vancouver",
@@ -507,30 +519,6 @@
 "source":"Aecon careers (RSS feed)",
 "url":"https://jobs.aecon.com/job/Toronto-Co-op%2C-Assistant-Coordinator%2C-EHS-ON/609254017/",
 "id":"ad6d01de89"
-},
-{
-"title":"Health & Safety Advisor",
-"employer":"Aecon",
-"city":"Scarborough",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-12-22",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/stconnect/job/Scarborough-Health-&-Safety-Advisor-ON/609190417/",
-"id":"e4c9ae9d9d"
-},
-{
-"title":"EHS Advisor",
-"employer":"Aecon",
-"city":"Cambridge",
-"prov":"ON",
-"region":"ON",
-"track":"OHS",
-"posted":"2026-12-19",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Cambridge-EHS-Advisor-ON/607263417/",
-"id":"e32a667a3b"
 },
 {
 "title":"Project Coordinator",
@@ -556,6 +544,18 @@
 "url":"https://jobs.opg.com/job/Timmins-Health-&-Safety-Advisor-ON-P4N-7C0/608204117/",
 "attr":"opg",
 "id":"ab181aa75a"
+},
+{
+"title":"Superintendent",
+"employer":"Aecon",
+"city":"Toronto",
+"prov":"ON",
+"region":"ON",
+"track":"CM",
+"posted":"2026-12-16",
+"source":"Aecon careers (RSS feed)",
+"url":"https://jobs.aecon.com/job/Toronto-Superintendent-ON/604667717/",
+"id":"717e57681d"
 },
 {
 "title":"Senior Project Coordinator (Municipal Infrastructure)",
@@ -652,18 +652,6 @@
 "source":"Chandos careers (SmartRecruiters Posting API)",
 "url":"https://jobs.smartrecruiters.com/Chandos/744000164462069",
 "id":"8d5acc0458"
-},
-{
-"title":"Directeur(trice) Construction (Opportunité future)",
-"employer":"Aecon",
-"city":"Montreal",
-"prov":"QC",
-"region":"QC",
-"track":"CM",
-"posted":"2026-12-01",
-"source":"Aecon careers (RSS feed)",
-"url":"https://jobs.aecon.com/job/Montreal-Directeur%28trice%29-Construction-%28Opportunit%C3%A9-future%29-Qu%C3%A9b/598964717/",
-"id":"03d9ee4e47"
 }
 ]
 }
