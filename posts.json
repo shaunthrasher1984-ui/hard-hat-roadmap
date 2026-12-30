@@ -675,6 +675,18 @@
       "url": "https://www.jobs.ca/bird-construction/jobs/m-e-coordinator-buildings-east-ottawa-on-54b92ddeaf00",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-30-ccohs-violence-awareness",
+      "date": "2026-12-30",
+      "track": "OHS",
+      "type": "free_training",
+      "title": "Violence in the Workplace: Awareness (free e-course)",
+      "org": "CCOHS",
+      "summary": "A free 20-minute online course on what workplace violence is, who it affects, and what employers must legally do to prevent it.",
+      "url": "https://www.ccohs.ca/products/courses/violence_awareness/",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
