@@ -687,6 +687,18 @@
       "url": "https://www.ccohs.ca/products/courses/violence_awareness/",
       "end_date": "",
       "status": "open"
+    },
+    {
+      "id": "p-2026-12-31-habitat-gta-volunteer",
+      "date": "2026-12-31",
+      "track": "CM",
+      "type": "volunteer",
+      "title": "Habitat for Humanity GTA build site and ReStore volunteer (Toronto)",
+      "org": "Habitat for Humanity GTA",
+      "summary": "Volunteer on affordable home build sites or in a ReStore across the GTA, with Crew Lead roles that build real site leadership experience (16+).",
+      "url": "https://habitatgta.ca/volunteer/",
+      "end_date": "",
+      "status": "open"
     }
   ]
 }
